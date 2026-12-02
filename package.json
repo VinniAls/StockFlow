@@ -1,0 +1,28 @@
+{
+  "name": "stockflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de gestão de estoque com histórico completo de movimentações e prevenção de inconsistências.",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VinniAls/StockFlow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/VinniAls/StockFlow/issues"
+  },
+  "homepage": "https://github.com/VinniAls/StockFlow#readme"
+}

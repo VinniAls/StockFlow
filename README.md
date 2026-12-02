@@ -146,7 +146,13 @@ StockFlow/
 
 ## Como rodar
 
->  Em construção. As instruções serão adicionadas a partir do setup do projeto.
+```bash
+cp backend/.env.example backend/.env
+cp frontend/.env.example frontend/.env
+npm run install:all   # instala as dependências do backend e do frontend
+npm run db:up         # sobe o PostgreSQL com Docker
+npm run dev           # sobe API (3333) e frontend (5173)
+```
 
 ## Licença
 
